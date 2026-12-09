@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "모루의 탑 : 달빛 깡강화",
+  "short_name": "모루의 탑",
+  "description": "설치 없이 1초 플레이! 조선 5무기 강화 · 1:1 탑 점령 · 15무공 8스탯 결투 · 1:1 랭커전",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "orientation": "portrait",
+  "theme_color": "#0c0a18",
+  "background_color": "#0c0a18",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
