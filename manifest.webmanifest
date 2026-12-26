@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "모루의 탑 : 깡강화",
+  "short_name": "모루의 탑",
+  "description": "5인 조선 영웅 · 국악 사운드 · 보스 반격 · 강화 각성 · 3부위 연계 · 1:1 탑 점령 RPG!",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "orientation": "portrait",
+  "theme_color": "#0c0908",
+  "background_color": "#0c0908",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
